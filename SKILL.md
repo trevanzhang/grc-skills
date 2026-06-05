@@ -6,7 +6,7 @@ Governance, Risk, and Compliance skill collection focused on trade compliance, r
 
 ## Usage
 
-This repository contains publishable skills under `skills/`.
+This repository contains skills under `skills/`.
 
 - Use `skills/total-revenue-check` to assess whether a trade business should recognize revenue using the gross method or net method.
 - Use `skills/ten-prohibitions-check` to review trade business compliance against SASAC Document No. 74 "ten prohibitions" requirements.
@@ -27,21 +27,6 @@ No runtime configuration is required. Users should provide contracts, transactio
 
 - Node.js 18.x or higher
 - npm or yarn
-
-## Publishing
-
-Validate the publishable skills individually:
-
-```bash
-npx publish-skills validate .\skills\total-revenue-check
-npx publish-skills validate .\skills\ten-prohibitions-check
-```
-
-Publish both skills:
-
-```bash
-npx publish-skills publish .\skills --all
-```
 
 ## License
 
