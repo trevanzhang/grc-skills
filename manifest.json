@@ -1,0 +1,42 @@
+{
+  "id": "grc-skills",
+  "name": "grc-skills",
+  "version": "1.0.0",
+  "description": "Governance, Risk, and Compliance skill collection",
+  "author": {
+    "name": "trevan"
+  },
+  "license": "ISC",
+  "tags": [
+    "grc",
+    "governance",
+    "risk",
+    "compliance",
+    "audit",
+    "trade-compliance"
+  ],
+  "schemaVersion": "1.0.0",
+  "agentSupport": {
+    "claude": {
+      "supported": true
+    },
+    "gemini": {
+      "supported": true
+    },
+    "cline": {
+      "supported": true
+    },
+    "codex": {
+      "supported": true
+    }
+  },
+  "content": {
+    "prompts": [],
+    "workflows": [],
+    "templates": [],
+    "resources": [
+      "skills/total-revenue-check/references/manual.md",
+      "skills/ten-prohibitions-check/references/manual.md"
+    ]
+  }
+}

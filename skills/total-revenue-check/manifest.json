@@ -1,0 +1,41 @@
+{
+  "id": "total-revenue-check",
+  "name": "total-revenue-check",
+  "version": "1.0.0",
+  "description": "Trade revenue recognition check for gross method versus net method decisions.",
+  "author": {
+    "name": "trevan"
+  },
+  "license": "ISC",
+  "tags": [
+    "grc",
+    "revenue-recognition",
+    "trade-compliance",
+    "audit",
+    "gross-method",
+    "net-method"
+  ],
+  "schemaVersion": "1.0.0",
+  "agentSupport": {
+    "claude": {
+      "supported": true
+    },
+    "gemini": {
+      "supported": true
+    },
+    "cline": {
+      "supported": true
+    },
+    "codex": {
+      "supported": true
+    }
+  },
+  "content": {
+    "prompts": [],
+    "workflows": [],
+    "templates": [],
+    "resources": [
+      "references/manual.md"
+    ]
+  }
+}

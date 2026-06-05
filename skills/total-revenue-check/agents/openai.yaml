@@ -1,0 +1,7 @@
+interface:
+  display_name: "Total Revenue Check"
+  short_description: "Assess gross versus net revenue recognition for trade transactions."
+  default_prompt: "Use $total-revenue-check to assess whether this trade transaction should use gross or net revenue recognition."
+
+policy:
+  allow_implicit_invocation: true

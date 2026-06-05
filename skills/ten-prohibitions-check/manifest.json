@@ -1,0 +1,41 @@
+{
+  "id": "ten-prohibitions-check",
+  "name": "ten-prohibitions-check",
+  "version": "1.0.0",
+  "description": "SASAC ten prohibitions trade compliance check for false or financing trade risks.",
+  "author": {
+    "name": "trevan"
+  },
+  "license": "ISC",
+  "tags": [
+    "grc",
+    "sasac",
+    "ten-prohibitions",
+    "trade-compliance",
+    "false-trade",
+    "financing-trade"
+  ],
+  "schemaVersion": "1.0.0",
+  "agentSupport": {
+    "claude": {
+      "supported": true
+    },
+    "gemini": {
+      "supported": true
+    },
+    "cline": {
+      "supported": true
+    },
+    "codex": {
+      "supported": true
+    }
+  },
+  "content": {
+    "prompts": [],
+    "workflows": [],
+    "templates": [],
+    "resources": [
+      "references/manual.md"
+    ]
+  }
+}

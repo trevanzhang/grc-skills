@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ten Prohibitions Check"
+  short_description: "Review trade compliance against SASAC ten prohibitions risk signals."
+  default_prompt: "Use $ten-prohibitions-check to review this trade transaction against the ten prohibitions compliance checklist."
+
+policy:
+  allow_implicit_invocation: true
