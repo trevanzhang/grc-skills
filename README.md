@@ -73,18 +73,3 @@ The checks are more reliable when you provide available evidence such as:
 ## Notes
 
 These skills provide structured GRC review assistance, not final legal, accounting, or regulatory opinions. For high-impact findings, verify conclusions with current regulations and qualified professionals.
-
-## Maintainer
-
-Validate each publishable skill before publishing:
-
-```bash
-npx publish-skills validate .\skills\total-revenue-check
-npx publish-skills validate .\skills\ten-prohibitions-check
-```
-
-Publish both skills as a batch:
-
-```bash
-npx publish-skills publish .\skills --all
-```
