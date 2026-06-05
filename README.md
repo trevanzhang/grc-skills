@@ -9,26 +9,38 @@ Governance, Risk, and Compliance skills for trade compliance review, revenue rec
 
 ## Installation
 
-Install all skills from this repository:
+List available skills:
 
 ```bash
-npx skills add trevanzhang/grc-skills --all
+npx skills add git@github.com:trevanzhang/grc-skills.git --list
 ```
 
-Install one skill only:
+Install both skills:
 
 ```bash
-npx skills add trevanzhang/grc-skills --skill total-revenue-check
-npx skills add trevanzhang/grc-skills --skill ten-prohibitions-check
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check --skill ten-prohibitions-check
+```
+
+Install one skill:
+
+```bash
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill ten-prohibitions-check
 ```
 
 Install globally so the skills are available across projects:
 
 ```bash
-npx skills add trevanzhang/grc-skills --all -g
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check --skill ten-prohibitions-check -g
 ```
 
-If your skills registry or repository name is different, replace `trevanzhang/grc-skills` with the actual repository address.
+The public GitHub shorthand also works when HTTPS cloning is available:
+
+```bash
+npx skills add trevanzhang/grc-skills --list
+```
+
+If your skills registry or repository name is different, replace `git@github.com:trevanzhang/grc-skills.git` with the actual repository address.
 
 ## Usage
 
