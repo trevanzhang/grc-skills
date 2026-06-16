@@ -6,6 +6,7 @@ Governance, Risk, and Compliance skills for trade compliance review, revenue rec
 
 - `total-revenue-check`: 判断贸易业务收入确认应采用总额法还是净额法，重点分析企业是否为主要责任人、是否在转让前控制商品。
 - `ten-prohibitions-check`: 基于国资委 74 号文“十不准”要求，对贸易业务进行虚假贸易、融资性贸易和异常交易风险核查。
+- `trade-flows-consistency-check`: 核查大宗商品贸易业务的合同流、货流（货权流）、资金流、票流是否一致闭环，识别资金回流、货权空转等虚假/融资性贸易信号。
 
 ## Installation
 
@@ -15,10 +16,10 @@ List available skills:
 npx skills add git@github.com:trevanzhang/grc-skills.git --list
 ```
 
-Install both skills:
+Install all skills:
 
 ```bash
-npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check --skill ten-prohibitions-check
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check --skill ten-prohibitions-check --skill trade-flows-consistency-check
 ```
 
 Install one skill:
@@ -26,12 +27,13 @@ Install one skill:
 ```bash
 npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check
 npx skills add git@github.com:trevanzhang/grc-skills.git --skill ten-prohibitions-check
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill trade-flows-consistency-check
 ```
 
 Install globally so the skills are available across projects:
 
 ```bash
-npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check --skill ten-prohibitions-check -g
+npx skills add git@github.com:trevanzhang/grc-skills.git --skill total-revenue-check --skill ten-prohibitions-check --skill trade-flows-consistency-check -g
 ```
 
 The public GitHub shorthand also works when HTTPS cloning is available:
@@ -54,11 +56,16 @@ Use $total-revenue-check to judge whether this trade transaction should use gros
 Use $ten-prohibitions-check to review this trade contract against SASAC ten prohibitions risk signals.
 ```
 
+```text
+Use $trade-flows-consistency-check to verify the contract, goods, funds, and invoice flow consistency of this bulk commodity trade.
+```
+
 You can also trigger the skills naturally with Chinese prompts such as:
 
 - “帮我判断这笔贸易业务收入确认应该用总额法还是净额法。”
 - “请按国资委十不准帮我检查这份贸易合同有没有融资性贸易风险。”
-- “这笔上下游指定供应商、固定价差的业务是否存在虚假贸易风险？”
+- “帮我核查这笔大宗商品业务的合同、资金、货、票四流是否合一。”
+- “这笔业务资金有没有回流？货权单据能不能函证？”
 
 ## Useful Inputs
 

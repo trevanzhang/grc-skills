@@ -36,7 +36,8 @@
     "templates": [],
     "resources": [
       "skills/total-revenue-check/references/manual.md",
-      "skills/ten-prohibitions-check/references/manual.md"
+      "skills/ten-prohibitions-check/references/manual.md",
+      "skills/trade-flows-consistency-check/references/manual.md"
     ]
   }
 }

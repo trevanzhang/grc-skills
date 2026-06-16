@@ -1,0 +1,43 @@
+{
+  "id": "trade-flows-consistency-check",
+  "name": "trade-flows-consistency-check",
+  "version": "1.0.0",
+  "description": "Trade contract-goods-funds-invoice consistency check for bulk commodity trade compliance.",
+  "author": {
+    "name": "trevan"
+  },
+  "license": "ISC",
+  "tags": [
+    "grc",
+    "trade-compliance",
+    "three-flows",
+    "four-flows",
+    "false-trade",
+    "financing-trade",
+    "bulk-commodity",
+    "audit"
+  ],
+  "schemaVersion": "1.0.0",
+  "agentSupport": {
+    "claude": {
+      "supported": true
+    },
+    "gemini": {
+      "supported": true
+    },
+    "cline": {
+      "supported": true
+    },
+    "codex": {
+      "supported": true
+    }
+  },
+  "content": {
+    "prompts": [],
+    "workflows": [],
+    "templates": [],
+    "resources": [
+      "references/manual.md"
+    ]
+  }
+}

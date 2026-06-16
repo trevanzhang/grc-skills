@@ -1,0 +1,7 @@
+interface:
+  display_name: "Trade Flows Consistency Check"
+  short_description: "Verify contract-goods-funds-invoice consistency for bulk commodity trade."
+  default_prompt: "Use $trade-flows-consistency-check to verify the consistency and closed-loop of contract, goods, funds, and invoice flows for this trade transaction."
+
+policy:
+  allow_implicit_invocation: true
